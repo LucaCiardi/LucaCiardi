@@ -1,31 +1,16 @@
-# About Me
+# Luca Ciardi
 
-Hello! I'm an aspiring Junior .NET Developer currently training with Generation Italy.  
-I'm passionate about coding and continuous learning.  
-My tech journey has been fueled by a desire to solve problems and create meaningful applications.
+Software Developer working on banking systems with **C#**, **VB.NET** and **T-SQL** on **SQL Server**.
 
-## Tech Stack
+My work focuses mainly on daemons, services and batch processes, data-integration flows, workflows and stored procedures. I also work on a desktop **WPF/MVVM** client integrated with **WCF** services.
 
-Here are the technologies I'm currently learning and working with:
+## Tech stack
 
-![T-SQL](https://img.shields.io/badge/-T--SQL-blue?logo=microsoft-sql-server&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-blue?logo=c-sharp&logoColor=white)
-![HTML](https://img.shields.io/badge/-HTML5-orange?logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS3-blue?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-yellow?logo=javascript&logoColor=white)
-![.NET](https://img.shields.io/badge/-.NET-purple?logo=.net&logoColor=white)
+- **Languages:** C#, VB.NET, T-SQL
+- **Platforms and tools:** .NET Framework, SQL Server, Git
+- **Backend and integration:** services, batch processes, workflows, JSON data flows
+- **Desktop:** WPF, MVVM, WCF
 
-## GitHub Stats
-![](https://github-readme-streak-stats.herokuapp.com/?user=LucaCiardi&theme=dark&hide_border=false)
+## Connect
 
-![](https://github-readme-stats.vercel.app/api?username=LucaCiardi&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=LucaCiardi&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-
-## Contact
-
-Feel free to connect with me:
-
-- [<img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" alt="LeetCode" height="24" style="border: none;">](https://leetcode.com/u/lxcIe07WlR/)
-- [<img src="https://raw.githubusercontent.com/codewars/branding/master/logo-black.svg" alt="Codewars" height="24" style="border: none;">](https://www.codewars.com/users/calon96)
+- [LinkedIn](https://www.linkedin.com/in/luca-ciardi)
